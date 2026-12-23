@@ -1,0 +1,8 @@
+{
+  "equity": 10000,
+  "peakEquity": 10400,
+  "dayStartEquity": 10050,
+  "positions": [
+    { "symbol": "ETHUSDT", "side": "LONG", "qty": 0.5, "entry": 3000, "stop": 2700, "mark": 3100 }
+  ]
+}

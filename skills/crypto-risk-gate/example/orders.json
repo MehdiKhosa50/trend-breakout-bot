@@ -1,0 +1,5 @@
+[
+  { "symbol": "SOLUSDT", "side": "LONG", "qty": 10, "entry": 150, "stop": 132 },
+  { "symbol": "BTCUSDT", "side": "SHORT", "qty": 0.02, "entry": 90000, "stop": 99000, "margin": "isolated", "leverage": 10 },
+  { "symbol": "ETHUSDT", "side": "LONG", "qty": 0.4, "entry": 3100, "stop": 2800 }
+]

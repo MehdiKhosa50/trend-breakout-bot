@@ -1,0 +1,10 @@
+{
+  "name": "trend-breakout-bot",
+  "version": "1.0.0",
+  "description": "Crypto trend-following paper bot with a pre-trade risk gate, a reproducible backtest and a public paper record",
+  "type": "module",
+  "license": "MIT",
+  "author": "Muntazir Mehdi",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test", "paper": "node paper_bot.mjs", "backtest": "node backtest.mjs" }
+}

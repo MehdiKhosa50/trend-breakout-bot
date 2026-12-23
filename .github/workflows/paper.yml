@@ -1,0 +1,23 @@
+name: Paper record
+# Runs shortly after each 4h candle closes and commits the updated paper accounts.
+on:
+  schedule:
+    - cron: '7 0,4,8,12,16,20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: paper-record
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node paper_bot.mjs --record
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paper
+          git diff --cached --quiet || (git commit -m "Paper record $(date -u +'%Y-%m-%d %H:%M') UTC" && git push)
