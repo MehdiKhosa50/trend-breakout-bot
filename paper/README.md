@@ -2,7 +2,7 @@
 
 Started 2026-12-23 12:00 UTC with $10,000 per account. Simulated trades on live Binance prices, no real money.
 
-**Last candle: 2026-12-23 12:00 UTC**
+**Last candle: 2026-12-23 20:00 UTC**
 
 | Account | Balance | Return | Closed trades | Won | Open | Blocked by gate |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Started 2026-12-23 12:00 UTC with $10,000 per account. Simulated trades on live 
 | v1 + gate | $10000.00 | +0.00% | 0 | 0 | 0 | 0 |
 | v2: long + short, 2% risk | $10000.00 | +0.00% | 0 | 0 | 0 | - |
 | v2 + gate | $10000.00 | +0.00% | 0 | 0 | 0 | 0 |
-| Holding BTC | $10000.00 | +0.00% | | | | |
+| Holding BTC | $9969.02 | -0.31% | | | | |
 
 ## New signals
 
