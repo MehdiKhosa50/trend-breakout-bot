@@ -2,15 +2,15 @@
 
 Started 2026-12-23 12:00 UTC with $10,000 per account. Simulated trades on live Binance prices, no real money.
 
-**Last candle: 2026-12-24 20:00 UTC**
+**Last candle: 2026-12-25 04:00 UTC**
 
 | Account | Balance | Return | Closed trades | Won | Open | Blocked by gate |
 |---|---|---|---|---|---|---|
-| v1: long only, 1% risk | $10000.00 | +0.00% | 0 | 0 | 0 | - |
-| v1 + gate | $10000.00 | +0.00% | 0 | 0 | 0 | 0 |
-| v2: long + short, 2% risk | $10000.00 | +0.00% | 0 | 0 | 0 | - |
-| v2 + gate | $10000.00 | +0.00% | 0 | 0 | 0 | 0 |
-| Holding BTC | $10239.18 | +2.39% | | | | |
+| v1: long only, 1% risk | $9999.33 | -0.01% | 0 | 0 | 1 | - |
+| v1 + gate | $9999.33 | -0.01% | 0 | 0 | 1 | 0 |
+| v2: long + short, 2% risk | $9998.60 | -0.01% | 0 | 0 | 1 | - |
+| v2 + gate | $9998.60 | -0.01% | 0 | 0 | 1 | 0 |
+| Holding BTC | $10452.92 | +4.53% | | | | |
 
 ## New signals
 
@@ -18,7 +18,12 @@ None on this candle.
 
 ## Open trades
 
-None.
+| Account | Trade | Since (UTC) | Entry | Stop now | Price | PnL $ |
+|---|---|---|---|---|---|---|
+| v1: long only, 1% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 59.16 | 70.38 | -1 |
+| v1 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 59.16 | 70.38 | -1 |
+| v2: long + short, 2% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 59.16 | 70.38 | -1 |
+| v2 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 59.16 | 70.38 | -1 |
 
 Coins this month: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, PEPE, HYPE, UNI
 
