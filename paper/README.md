@@ -2,15 +2,15 @@
 
 Started 2026-12-23 12:00 UTC with $10,000 per account. Simulated trades on live Binance prices, no real money.
 
-**Last candle: 2026-12-26 20:00 UTC**
+**Last candle: 2026-12-27 04:00 UTC**
 
 | Account | Balance | Return | Closed trades | Won | Open | Blocked by gate |
 |---|---|---|---|---|---|---|
-| v1: long only, 1% risk | $9983.25 | -0.17% | 0 | 0 | 2 | - |
-| v1 + gate | $9983.25 | -0.17% | 0 | 0 | 2 | 0 |
-| v2: long + short, 2% risk | $9965.34 | -0.35% | 0 | 0 | 2 | - |
-| v2 + gate | $9965.34 | -0.35% | 0 | 0 | 2 | 0 |
-| Holding BTC | $10480.79 | +4.81% | | | | |
+| v1: long only, 1% risk | $9977.87 | -0.22% | 0 | 0 | 2 | - |
+| v1 + gate | $9977.87 | -0.22% | 0 | 0 | 2 | 0 |
+| v2: long + short, 2% risk | $9954.33 | -0.46% | 0 | 0 | 2 | - |
+| v2 + gate | $9954.33 | -0.46% | 0 | 0 | 2 | 0 |
+| Holding BTC | $10437.06 | +4.37% | | | | |
 
 ## New signals
 
@@ -20,14 +20,14 @@ None on this candle.
 
 | Account | Trade | Since (UTC) | Entry | Stop now | Price | PnL $ |
 |---|---|---|---|---|---|---|
-| v1: long only, 1% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 61.56 | 70.01 | -4 |
-| v1: long only, 1% risk | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1373.71 | 1581.06 | -13 |
-| v1 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 61.56 | 70.01 | -4 |
-| v1 + gate | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1373.71 | 1581.06 | -13 |
-| v2: long + short, 2% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 61.56 | 70.01 | -8 |
-| v2: long + short, 2% risk | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1373.71 | 1581.06 | -27 |
-| v2 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 61.56 | 70.01 | -8 |
-| v2 + gate | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1373.71 | 1581.06 | -27 |
+| v1: long only, 1% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 62.22 | 69.43 | -9 |
+| v1: long only, 1% risk | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1393.28 | 1579.78 | -14 |
+| v1 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 62.22 | 69.43 | -9 |
+| v1 + gate | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1393.28 | 1579.78 | -14 |
+| v2: long + short, 2% risk | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 62.22 | 69.43 | -18 |
+| v2: long + short, 2% risk | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1393.28 | 1579.78 | -28 |
+| v2 + gate | LONG HYPEUSDT | 2026-12-25 00:00 | 70.39 | 62.22 | 69.43 | -18 |
+| v2 + gate | LONG ETHUSDT | 2026-12-25 12:00 | 1610.18 | 1393.28 | 1579.78 | -28 |
 
 Coins this month: BTC, ETH, SOL, ZEC, XRP, BNB, NEAR, PEPE, HYPE, UNI
 
