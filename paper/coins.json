@@ -10,5 +10,17 @@
     "PEPEUSDT",
     "HYPEUSDT",
     "UNIUSDT"
+  ],
+  "2027-01": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "ZECUSDT",
+    "XRPUSDT",
+    "BNBUSDT",
+    "NEARUSDT",
+    "HYPEUSDT",
+    "STRKUSDT",
+    "DOGEUSDT"
   ]
 }
